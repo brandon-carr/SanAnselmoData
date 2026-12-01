@@ -4369,9 +4369,27 @@
     "geocode_status": "success",
     "geocoded_address": "66, Sais Avenue, San Anselmo, Marin County, California, 94960, United States",
     "last_changed_at": "2026-04-17T14:45:06+00:00",
-    "last_seen_at": "2026-08-12T14:36:22+00:00",
+    "last_seen_at": "2026-12-01T03:59:42+00:00",
     "latitude": "37.9793223",
     "longitude": "-122.5678427"
+  },
+  "26ef699a34429804": {
+    "address": "109 Oak Knoll Ave",
+    "address_id": "26ef699a34429804",
+    "city_state_zip": "San Anselmo, CA, 94960",
+    "data_hash": "21ee3365cf045210c83acb607e9473ab6584e2ec1f790adb3f68f290407bc8ff",
+    "extra": {},
+    "first_seen_at": "2026-12-01T04:00:06+00:00",
+    "geocode_attempts": 1,
+    "geocode_error": "",
+    "geocode_last_attempt_at": "2026-12-01T04:02:43+00:00",
+    "geocode_source": "nominatim",
+    "geocode_status": "success",
+    "geocoded_address": "109, Oak Knoll Avenue, San Anselmo, Marin County, California, 94960, United States",
+    "last_changed_at": "2026-12-01T04:02:43+00:00",
+    "last_seen_at": "2026-12-01T04:02:43+00:00",
+    "latitude": "37.9855504",
+    "longitude": "-122.5792095"
   },
   "27118c2fee739d9e": {
     "address": "431 San Anselmo Ave",
@@ -10615,7 +10633,7 @@
     "geocode_status": "success",
     "geocoded_address": "52, Butterfield Road, San Anselmo, Marin County, California, 94960, United States",
     "last_changed_at": "2026-10-29T19:07:08+00:00",
-    "last_seen_at": "2026-10-29T19:07:08+00:00",
+    "last_seen_at": "2026-12-01T04:02:38+00:00",
     "latitude": "37.9887151",
     "longitude": "-122.5777385"
   },
@@ -13372,6 +13390,24 @@
     "last_seen_at": "2026-04-12T20:13:50+00:00",
     "latitude": "37.9712503",
     "longitude": "-122.5625947"
+  },
+  "77864e45b5559627": {
+    "address": "127 Brookmead Ct",
+    "address_id": "77864e45b5559627",
+    "city_state_zip": "San Anselmo, CA, 94960",
+    "data_hash": "5e5225844dc7fb7ad5be8d767e6a22606251909042dbfac7b1247477d8c506ee",
+    "extra": {},
+    "first_seen_at": "2026-12-01T03:59:51+00:00",
+    "geocode_attempts": 1,
+    "geocode_error": "",
+    "geocode_last_attempt_at": "2026-12-01T04:02:44+00:00",
+    "geocode_source": "nominatim",
+    "geocode_status": "success",
+    "geocoded_address": "127, Brookmead Court, San Anselmo, Marin County, California, 94960, United States",
+    "last_changed_at": "2026-12-01T04:02:44+00:00",
+    "last_seen_at": "2026-12-01T04:02:44+00:00",
+    "latitude": "37.9893739",
+    "longitude": "-122.5758481"
   },
   "77acecaee4c06f27": {
     "address": "22 Karl Ave",
@@ -20353,7 +20389,7 @@
     "geocode_status": "success",
     "geocoded_address": "171, Prospect Avenue, San Anselmo, Marin County, California, 94960, United States",
     "last_changed_at": "2026-04-12T20:11:44+00:00",
-    "last_seen_at": "2026-04-12T20:11:44+00:00",
+    "last_seen_at": "2026-12-01T04:02:31+00:00",
     "latitude": "37.9710158",
     "longitude": "-122.5578405"
   },
@@ -22945,7 +22981,7 @@
     "geocode_status": "success",
     "geocoded_address": "127, Oak Springs Drive, San Anselmo, Marin County, California, 94960, United States",
     "last_changed_at": "2026-05-05T18:29:19+00:00",
-    "last_seen_at": "2026-11-18T21:32:27+00:00",
+    "last_seen_at": "2026-12-01T04:02:36+00:00",
     "latitude": "37.9968196",
     "longitude": "-122.5846867"
   },
