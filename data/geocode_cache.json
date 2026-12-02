@@ -599,6 +599,14 @@
     "queried_at": "2026-04-12T20:26:18+00:00",
     "query": "1032 Sir Francis Drake Blvd, San Anselmo, CA, 94960"
   },
+  "1037 san anselmo ave, san anselmo, ca, 94960": {
+    "geocode_source": "nominatim",
+    "geocoded_address": "1037, San Anselmo Avenue, San Anselmo, Marin County, California, 94960, United States",
+    "latitude": "37.9782992",
+    "longitude": "-122.5703072",
+    "queried_at": "2026-12-02T11:57:22+00:00",
+    "query": "1037 San Anselmo Ave, San Anselmo, CA, 94960"
+  },
   "104 broadmoor ave, san anselmo, ca, 94960": {
     "geocode_source": "nominatim",
     "geocoded_address": "104, Broadmoor Avenue, San Anselmo, Marin County, California, 94960, United States",
@@ -5951,6 +5959,14 @@
     "queried_at": "2026-04-21T15:02:18+00:00",
     "query": "233 San Anselmo Ave, San Anselmo, CA, 94960"
   },
+  "235 floribel ave, san anselmo, ca, 94960": {
+    "geocode_source": "nominatim",
+    "geocoded_address": "235, Floribel Avenue, San Anselmo, Marin County, California, 94960, United States",
+    "latitude": "37.9773439",
+    "longitude": "-122.5753782",
+    "queried_at": "2026-12-02T11:57:20+00:00",
+    "query": "235 Floribel Ave, San Anselmo, CA, 94960"
+  },
   "238 saunders ave, san anselmo, ca, 94960": {
     "geocode_source": "nominatim",
     "geocoded_address": "238, Saunders Avenue, San Anselmo, Marin County, California, 94960, United States",
@@ -7286,6 +7302,14 @@
     "longitude": "-122.5742098",
     "queried_at": "2026-04-11T23:22:11+00:00",
     "query": "314 THE ALAMEDA, SAN ANSELMO, CA, 94960"
+  },
+  "315 greenfield ave, san anselmo, ca, 94960": {
+    "geocode_source": "nominatim",
+    "geocoded_address": "315, Greenfield Avenue, San Anselmo, Marin County, California, 94960, United States",
+    "latitude": "37.9760313",
+    "longitude": "-122.5529997",
+    "queried_at": "2026-12-02T11:57:19+00:00",
+    "query": "315 Greenfield Ave, San Anselmo, CA, 94960"
   },
   "317 greenfield ave, san anselmo, ca, 94960": {
     "geocode_source": "nominatim",

@@ -5575,7 +5575,7 @@
     "geocode_status": "success",
     "geocoded_address": "420, Greenfield Avenue, San Anselmo, Marin County, California, 94960, United States",
     "last_changed_at": "2026-04-12T20:20:21+00:00",
-    "last_seen_at": "2026-10-26T19:29:39+00:00",
+    "last_seen_at": "2026-12-02T11:57:04+00:00",
     "latitude": "37.9757480",
     "longitude": "-122.5518594"
   },
@@ -6731,6 +6731,24 @@
     "latitude": "37.9759273",
     "longitude": "-122.5678354"
   },
+  "3e4f211b0cd8ea96": {
+    "address": "315 Greenfield Ave",
+    "address_id": "3e4f211b0cd8ea96",
+    "city_state_zip": "San Anselmo, CA, 94960",
+    "data_hash": "0e6ddf2fdda926e5e7528b86d22dc1a7a276a446391db3f038e3bc5003bc0199",
+    "extra": {},
+    "first_seen_at": "2026-12-02T11:57:05+00:00",
+    "geocode_attempts": 1,
+    "geocode_error": "",
+    "geocode_last_attempt_at": "2026-12-02T11:57:19+00:00",
+    "geocode_source": "nominatim",
+    "geocode_status": "success",
+    "geocoded_address": "315, Greenfield Avenue, San Anselmo, Marin County, California, 94960, United States",
+    "last_changed_at": "2026-12-02T11:57:19+00:00",
+    "last_seen_at": "2026-12-02T11:57:19+00:00",
+    "latitude": "37.9760313",
+    "longitude": "-122.5529997"
+  },
   "3e4f728067b63eaa": {
     "address": "10 Yolanda Dr",
     "address_id": "3e4f728067b63eaa",
@@ -7072,6 +7090,24 @@
     "last_seen_at": "2026-08-11T14:34:42+00:00",
     "latitude": "37.9967820",
     "longitude": "-122.5792430"
+  },
+  "41c507290ba6aefe": {
+    "address": "1037 San Anselmo Ave",
+    "address_id": "41c507290ba6aefe",
+    "city_state_zip": "San Anselmo, CA, 94960",
+    "data_hash": "661dac1cd92641fbb9a69707fc52636a17ba6a26cefd99cd60841577f04e5e2b",
+    "extra": {},
+    "first_seen_at": "2026-12-02T11:53:34+00:00",
+    "geocode_attempts": 1,
+    "geocode_error": "",
+    "geocode_last_attempt_at": "2026-12-02T11:57:20+00:00",
+    "geocode_source": "nominatim",
+    "geocode_status": "success",
+    "geocoded_address": "1037, San Anselmo Avenue, San Anselmo, Marin County, California, 94960, United States",
+    "last_changed_at": "2026-12-02T11:57:20+00:00",
+    "last_seen_at": "2026-12-02T11:57:20+00:00",
+    "latitude": "37.9782992",
+    "longitude": "-122.5703072"
   },
   "420261b3ad4500a0": {
     "address": "30 Hillcrest Ct",
@@ -9427,7 +9463,7 @@
     "geocode_status": "success",
     "geocoded_address": "Crooked Avenue, San Anselmo, Marin County, California, 94957, United States",
     "last_changed_at": "2026-11-05T20:48:20+00:00",
-    "last_seen_at": "2026-11-05T20:48:20+00:00",
+    "last_seen_at": "2026-12-02T11:56:57+00:00",
     "latitude": "37.9804635",
     "longitude": "-122.5579873"
   },
@@ -13859,6 +13895,24 @@
     "latitude": "37.9716460",
     "longitude": "-122.5649224"
   },
+  "7b74a7682709ded4": {
+    "address": "235 Floribel Ave",
+    "address_id": "7b74a7682709ded4",
+    "city_state_zip": "San Anselmo, CA, 94960",
+    "data_hash": "c99be17c8fae24b1c3e107d1f83969e455ecea6fc34439264c474a026ef11390",
+    "extra": {},
+    "first_seen_at": "2026-12-02T11:53:34+00:00",
+    "geocode_attempts": 1,
+    "geocode_error": "",
+    "geocode_last_attempt_at": "2026-12-02T11:57:19+00:00",
+    "geocode_source": "nominatim",
+    "geocode_status": "success",
+    "geocoded_address": "235, Floribel Avenue, San Anselmo, Marin County, California, 94960, United States",
+    "last_changed_at": "2026-12-02T11:57:19+00:00",
+    "last_seen_at": "2026-12-02T11:57:19+00:00",
+    "latitude": "37.9773439",
+    "longitude": "-122.5753782"
+  },
   "7b9e5c424ca14a68": {
     "address": "75 Kensington Rd",
     "address_id": "7b9e5c424ca14a68",
@@ -17851,7 +17905,7 @@
     "geocode_status": "success",
     "geocoded_address": "701, Redwood Road, San Anselmo, Marin County, California, 94960, United States",
     "last_changed_at": "2026-04-12T20:14:31+00:00",
-    "last_seen_at": "2026-10-19T19:26:01+00:00",
+    "last_seen_at": "2026-12-02T11:56:55+00:00",
     "latitude": "37.9727277",
     "longitude": "-122.5719277"
   },
@@ -18229,7 +18283,7 @@
     "geocode_status": "success",
     "geocoded_address": "71, Oak Springs Drive, San Anselmo, Marin County, California, 94960, United States",
     "last_changed_at": "2026-08-14T14:31:03+00:00",
-    "last_seen_at": "2026-08-14T14:31:03+00:00",
+    "last_seen_at": "2026-12-02T11:56:49+00:00",
     "latitude": "37.9989073",
     "longitude": "-122.5840493"
   },
@@ -18733,7 +18787,7 @@
     "geocode_status": "success",
     "geocoded_address": "411, The Alameda, San Anselmo, Marin County, California, 94960, United States",
     "last_changed_at": "2026-09-30T18:31:41+00:00",
-    "last_seen_at": "2026-11-12T21:01:00+00:00",
+    "last_seen_at": "2026-12-02T11:56:58+00:00",
     "latitude": "37.9989110",
     "longitude": "-122.5740150"
   },
@@ -19255,7 +19309,7 @@
     "geocode_status": "success",
     "geocoded_address": "4, East Court, San Anselmo, Marin County, California, 94960, United States",
     "last_changed_at": "2026-11-17T21:50:58+00:00",
-    "last_seen_at": "2026-11-17T21:50:58+00:00",
+    "last_seen_at": "2026-12-02T11:57:06+00:00",
     "latitude": "37.9901422",
     "longitude": "-122.5788549"
   },
@@ -21091,7 +21145,7 @@
     "geocode_status": "error",
     "geocoded_address": "",
     "last_changed_at": "2026-04-12T20:21:45+00:00",
-    "last_seen_at": "2026-11-19T21:43:40+00:00",
+    "last_seen_at": "2026-12-02T11:56:43+00:00",
     "latitude": "",
     "longitude": ""
   },
@@ -21217,7 +21271,7 @@
     "geocode_status": "success",
     "geocoded_address": "60, Longview Avenue, San Anselmo, Marin County, California, 94960, United States",
     "last_changed_at": "2026-07-29T15:27:15+00:00",
-    "last_seen_at": "2026-10-21T18:11:44+00:00",
+    "last_seen_at": "2026-12-02T11:57:00+00:00",
     "latitude": "37.9789646",
     "longitude": "-122.5547930"
   },
@@ -26383,7 +26437,7 @@
     "geocode_status": "success",
     "geocoded_address": "46, Tomahawk Drive, San Anselmo, Marin County, California, 94960, United States",
     "last_changed_at": "2026-04-12T20:13:33+00:00",
-    "last_seen_at": "2026-11-24T23:08:11+00:00",
+    "last_seen_at": "2026-12-02T11:57:13+00:00",
     "latitude": "37.9918310",
     "longitude": "-122.5688178"
   },
@@ -26977,7 +27031,7 @@
     "geocode_status": "success",
     "geocoded_address": "115, Tunstead Avenue, San Anselmo, Marin County, California, 94960, United States",
     "last_changed_at": "2026-04-12T20:01:02+00:00",
-    "last_seen_at": "2026-11-17T21:50:32+00:00",
+    "last_seen_at": "2026-12-02T11:56:45+00:00",
     "latitude": "37.9742140",
     "longitude": "-122.5628680"
   },
