@@ -1,20 +1,20 @@
 {
   "batch_size": 50,
   "errors": [],
-  "last_run_finished_at": "2026-12-02T11:56:33+00:00",
-  "last_run_started_at": "2026-12-02T11:56:20+00:00",
+  "last_run_finished_at": "2026-12-03T16:00:26+00:00",
+  "last_run_started_at": "2026-12-03T16:00:14+00:00",
   "last_run_status": "success",
   "last_summary": {
     "prefix_summaries": {
       "AB": {
         "changed": 0,
-        "found": 0,
-        "new": 0,
-        "next_sequence": 125,
+        "found": 2,
+        "new": 2,
+        "next_sequence": 127,
         "prefix": "AB",
         "requested_batch_size": 50,
         "start_sequence": 125,
-        "stopped_at_missing": "AB2026-0125",
+        "stopped_at_missing": "AB2026-0127",
         "unchanged": 0,
         "year": 2026
       },
@@ -36,28 +36,28 @@
     "AB": {
       "errors": [],
       "exhausted": true,
-      "last_run_finished_at": "2026-12-02T11:56:29+00:00",
-      "last_run_started_at": "2026-12-02T11:56:25+00:00",
+      "last_run_finished_at": "2026-12-03T16:00:22+00:00",
+      "last_run_started_at": "2026-12-03T16:00:18+00:00",
       "last_run_status": "success",
       "last_summary": {
         "changed": 0,
-        "found": 0,
-        "new": 0,
-        "next_sequence": 125,
+        "found": 2,
+        "new": 2,
+        "next_sequence": 127,
         "prefix": "AB",
         "requested_batch_size": 50,
         "start_sequence": 125,
-        "stopped_at_missing": "AB2026-0125",
+        "stopped_at_missing": "AB2026-0127",
         "unchanged": 0,
         "year": 2026
       },
-      "next_sequence": 125
+      "next_sequence": 127
     },
     "CV": {
       "errors": [],
       "exhausted": true,
-      "last_run_finished_at": "2026-12-02T11:56:33+00:00",
-      "last_run_started_at": "2026-12-02T11:56:29+00:00",
+      "last_run_finished_at": "2026-12-03T16:00:26+00:00",
+      "last_run_started_at": "2026-12-03T16:00:22+00:00",
       "last_run_status": "success",
       "last_summary": {
         "changed": 0,
@@ -122,28 +122,28 @@
       "AB": {
         "errors": [],
         "exhausted": true,
-        "last_run_finished_at": "2026-12-02T11:56:29+00:00",
-        "last_run_started_at": "2026-12-02T11:56:25+00:00",
+        "last_run_finished_at": "2026-12-03T16:00:22+00:00",
+        "last_run_started_at": "2026-12-03T16:00:18+00:00",
         "last_run_status": "success",
         "last_summary": {
           "changed": 0,
-          "found": 0,
-          "new": 0,
-          "next_sequence": 125,
+          "found": 2,
+          "new": 2,
+          "next_sequence": 127,
           "prefix": "AB",
           "requested_batch_size": 50,
           "start_sequence": 125,
-          "stopped_at_missing": "AB2026-0125",
+          "stopped_at_missing": "AB2026-0127",
           "unchanged": 0,
           "year": 2026
         },
-        "next_sequence": 125
+        "next_sequence": 127
       },
       "CV": {
         "errors": [],
         "exhausted": true,
-        "last_run_finished_at": "2026-12-02T11:56:33+00:00",
-        "last_run_started_at": "2026-12-02T11:56:29+00:00",
+        "last_run_finished_at": "2026-12-03T16:00:26+00:00",
+        "last_run_started_at": "2026-12-03T16:00:22+00:00",
         "last_run_status": "success",
         "last_summary": {
           "changed": 0,

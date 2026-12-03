@@ -655,6 +655,14 @@
     "queried_at": "2026-11-05T20:48:23+00:00",
     "query": "106 Alder Ave, San Anselmo, CA, 94960"
   },
+  "106 hawthorne ave, san anselmo, ca, 94960": {
+    "geocode_source": "nominatim",
+    "geocoded_address": "106, Hawthorne Avenue, San Anselmo, Marin County, California, 94960, United States",
+    "latitude": "37.9871155",
+    "longitude": "-122.5791173",
+    "queried_at": "2026-12-03T16:00:53+00:00",
+    "query": "106 Hawthorne Ave, San Anselmo, CA, 94960"
+  },
   "106 humboldt ave, san anselmo, ca, 94960": {
     "geocode_source": "nominatim",
     "geocoded_address": "106, Humboldt Avenue, San Anselmo, Marin County, California, 94960, United States",
