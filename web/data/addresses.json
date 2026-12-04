@@ -661,7 +661,7 @@
     "geocode_status": "success",
     "geocoded_address": "15, Prospect Avenue, San Anselmo, Marin County, California, 94960, United States",
     "last_changed_at": "2026-04-12T20:05:01+00:00",
-    "last_seen_at": "2026-04-14T01:26:34+00:00",
+    "last_seen_at": "2026-12-04T21:31:31+00:00",
     "latitude": "37.9725931",
     "longitude": "-122.5592938"
   },
@@ -6388,6 +6388,24 @@
     "last_seen_at": "2026-04-14T01:28:14+00:00",
     "latitude": "37.9773643",
     "longitude": "-122.5672863"
+  },
+  "39caed374a79648d": {
+    "address": "9 Francis Ave",
+    "address_id": "39caed374a79648d",
+    "city_state_zip": "San Anselmo, CA, 94960",
+    "data_hash": "b931182e872dcd89e5d4455d727d4aef0a351c8bb91ae6d222424263670eef99",
+    "extra": {},
+    "first_seen_at": "2026-12-04T21:31:31+00:00",
+    "geocode_attempts": 1,
+    "geocode_error": "",
+    "geocode_last_attempt_at": "2026-12-04T21:34:39+00:00",
+    "geocode_source": "nominatim",
+    "geocode_status": "success",
+    "geocoded_address": "9, Francis Avenue, San Anselmo, Marin County, California, 94960, United States",
+    "last_changed_at": "2026-12-04T21:34:39+00:00",
+    "last_seen_at": "2026-12-04T21:34:39+00:00",
+    "latitude": "37.9810896",
+    "longitude": "-122.5807174"
   },
   "3a2d8fe61eebe62a": {
     "address": "35 Scenic Ave",
@@ -29335,7 +29353,7 @@
     "geocode_status": "success",
     "geocoded_address": "191, The Alameda, San Anselmo, Marin County, California, 94960, United States",
     "last_changed_at": "2026-04-12T20:15:27+00:00",
-    "last_seen_at": "2026-10-14T18:08:04+00:00",
+    "last_seen_at": "2026-12-04T21:32:06+00:00",
     "latitude": "37.9935766",
     "longitude": "-122.5757961"
   },

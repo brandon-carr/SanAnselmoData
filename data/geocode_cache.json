@@ -12839,6 +12839,14 @@
     "queried_at": "2026-04-12T20:40:05+00:00",
     "query": "9 Fern Ln, San Anselmo, CA, 94960"
   },
+  "9 francis ave, san anselmo, ca, 94960": {
+    "geocode_source": "nominatim",
+    "geocoded_address": "9, Francis Avenue, San Anselmo, Marin County, California, 94960, United States",
+    "latitude": "37.9810896",
+    "longitude": "-122.5807174",
+    "queried_at": "2026-12-04T21:34:40+00:00",
+    "query": "9 Francis Ave, San Anselmo, CA, 94960"
+  },
   "9 grove hill ave, san anselmo, ca, 94960": {
     "geocode_source": "nominatim",
     "geocoded_address": "9, South Grove Hill Avenue, San Anselmo, Marin County, California, 94960, United States",
