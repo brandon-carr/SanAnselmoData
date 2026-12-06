@@ -1415,6 +1415,14 @@
     "queried_at": "2026-04-12T20:49:19+00:00",
     "query": "12 Arroyo Ave, San Anselmo, CA, 94960"
   },
+  "12 aspen ct, san anselmo, ca, 94960": {
+    "geocode_source": "nominatim",
+    "geocoded_address": "12, Aspen Court, San Anselmo, Marin County, California, 94960, United States",
+    "latitude": "37.9849115",
+    "longitude": "-122.5729264",
+    "queried_at": "2026-12-06T21:26:39+00:00",
+    "query": "12 Aspen Ct, San Anselmo, CA, 94960"
+  },
   "12 austin ave, san anselmo, ca, 94960": {
     "geocode_source": "nominatim",
     "geocoded_address": "12, Austin Avenue, San Anselmo, Marin County, California, 94960, United States",
