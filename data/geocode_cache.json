@@ -1791,6 +1791,14 @@
     "queried_at": "2026-04-12T20:25:56+00:00",
     "query": "124 Greenfield Ave, San Anselmo, CA, 94960"
   },
+  "124 prospect ave, san anselmo, ca, 94960": {
+    "geocode_source": "nominatim",
+    "geocoded_address": "124, Prospect Avenue, San Anselmo, Marin County, California, 94960, United States",
+    "latitude": "37.9719736",
+    "longitude": "-122.5587369",
+    "queried_at": "2026-12-08T03:07:36+00:00",
+    "query": "124 Prospect Ave, San Anselmo, CA, 94960"
+  },
   "124 saunders ave, san anselmo, ca, 94960": {
     "geocode_source": "nominatim",
     "geocoded_address": "124, Saunders Avenue, San Anselmo, Marin County, California, 94960, United States",
@@ -9694,6 +9702,14 @@
     "longitude": "-122.5787052",
     "queried_at": "2026-04-12T20:49:50+00:00",
     "query": "5 Deer Park Ln, San Anselmo, CA, 94960"
+  },
+  "5 fairview ct, san anselmo, ca, 94960": {
+    "geocode_source": "nominatim",
+    "geocoded_address": "5, Fairview Court, San Anselmo, Marin County, California, 94960, United States",
+    "latitude": "37.9892524",
+    "longitude": "-122.5778121",
+    "queried_at": "2026-12-08T03:07:37+00:00",
+    "query": "5 Fairview Ct, San Anselmo, CA, 94960"
   },
   "5 greenfield ct, san anselmo, ca, 94960": {
     "geocode_source": "nominatim",
