@@ -4039,6 +4039,14 @@
     "queried_at": "2026-04-11T23:23:07+00:00",
     "query": "169 TUNSTEAD AVE, SAN ANSELMO, CA, 94960"
   },
+  "17 calumet ave, san anselmo, ca, 94960": {
+    "geocode_source": "nominatim",
+    "geocoded_address": "17, Calumet Avenue, San Anselmo, Marin County, California, 94960, United States",
+    "latitude": "37.9810743",
+    "longitude": "-122.5679609",
+    "queried_at": "2026-12-09T00:12:57+00:00",
+    "query": "17 Calumet Ave, San Anselmo, CA, 94960"
+  },
   "17 hawthorne ave, san anselmo, ca, 94960": {
     "geocode_source": "nominatim",
     "geocoded_address": "17, Hawthorne Avenue, San Anselmo, Marin County, California, 94960, United States",
