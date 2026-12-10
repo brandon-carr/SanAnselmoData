@@ -5455,6 +5455,14 @@
     "queried_at": "2026-04-12T19:05:26+00:00",
     "query": "21 Rosemont Ave, San Anselmo, CA, 94960"
   },
+  "21 santa barbara ave, san anselmo, ca, 94960": {
+    "geocode_source": "nominatim",
+    "geocoded_address": "21, Santa Barbara Avenue, San Anselmo, Marin County, California, 94960, United States",
+    "latitude": "37.9870097",
+    "longitude": "-122.5659399",
+    "queried_at": "2026-12-10T04:25:23+00:00",
+    "query": "21 Santa Barbara Ave, San Anselmo, CA, 94960"
+  },
   "21 tamalpais ave, san anselmo, ca, 94960": {
     "geocode_source": "nominatim",
     "geocoded_address": "Taco Jane's, 21, Tamalpais Avenue, San Anselmo, Marin County, California, 94960, United States",
@@ -6022,6 +6030,14 @@
     "longitude": "-122.5770918",
     "queried_at": "2026-04-12T20:40:37+00:00",
     "query": "24 Carlson Ave, San Anselmo, CA, 94960"
+  },
+  "24 durham rd, san anselmo, ca, 94960": {
+    "geocode_source": "nominatim",
+    "geocoded_address": "24, Durham Road, San Anselmo, Marin County, California, 94960, United States",
+    "latitude": "37.9871255",
+    "longitude": "-122.5664379",
+    "queried_at": "2026-12-10T04:25:23+00:00",
+    "query": "24 Durham Rd, San Anselmo, CA, 94960"
   },
   "24 elm ave, san anselmo, ca, 94960": {
     "geocode_source": "nominatim",
@@ -8327,6 +8343,14 @@
     "queried_at": "2026-04-12T19:05:24+00:00",
     "query": "4 Herrera Ct, San Anselmo, CA, 94960"
   },
+  "4 hillcrest ave, san anselmo, ca, 94960": {
+    "geocode_source": "nominatim",
+    "geocoded_address": "4, Hillcrest Avenue, San Anselmo, Marin County, California, 94960, United States",
+    "latitude": "37.9779703",
+    "longitude": "-122.5718766",
+    "queried_at": "2026-12-10T04:25:21+00:00",
+    "query": "4 Hillcrest Ave, San Anselmo, CA, 94960"
+  },
   "4 island dr, san anselmo, ca, 94960": {
     "geocode_source": "nominatim",
     "geocoded_address": "4, Island Drive, San Anselmo, Marin County, California, 94901, United States",
@@ -8974,6 +8998,14 @@
     "longitude": "-122.5693351",
     "queried_at": "2026-04-12T20:40:21+00:00",
     "query": "434 Laurel Ave, San Anselmo, CA, 94960"
+  },
+  "435 laurel ave, san anselmo, ca, 94960": {
+    "geocode_source": "nominatim",
+    "geocoded_address": "435, Laurel Avenue, San Anselmo, Marin County, California, 94960, United States",
+    "latitude": "37.9745693",
+    "longitude": "-122.5689319",
+    "queried_at": "2026-12-10T04:25:25+00:00",
+    "query": "435 Laurel Ave, San Anselmo, CA, 94960"
   },
   "435 scenic ave, san anselmo, ca, 94960": {
     "geocode_source": "nominatim",
@@ -9694,6 +9726,14 @@
     "longitude": "-122.5760006",
     "queried_at": "2026-05-20T16:35:51+00:00",
     "query": "5 Caleta Ave, San Anselmo, CA, 94960"
+  },
+  "5 carlson ave, san anselmo, ca, 94960": {
+    "geocode_source": "nominatim",
+    "geocoded_address": "5, Carlson Avenue, San Anselmo, Marin County, California, 94960, United States",
+    "latitude": "37.9933221",
+    "longitude": "-122.5771490",
+    "queried_at": "2026-12-10T04:25:26+00:00",
+    "query": "5 Carlson Ave, San Anselmo, CA, 94960"
   },
   "5 cedar st, san anselmo, ca, 94960": {
     "geocode_source": "nominatim",

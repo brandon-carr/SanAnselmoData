@@ -503,6 +503,24 @@
     "latitude": "37.9896455",
     "longitude": "-122.5729540"
   },
+  "03d6047773b37840": {
+    "address": "24 Durham Rd",
+    "address_id": "03d6047773b37840",
+    "city_state_zip": "San Anselmo, CA, 94960",
+    "data_hash": "5abb7d59c496d504f556f256e5ade3aa31ce47d0d6151ca51888b649901d02e3",
+    "extra": {},
+    "first_seen_at": "2026-12-10T04:24:47+00:00",
+    "geocode_attempts": 1,
+    "geocode_error": "",
+    "geocode_last_attempt_at": "2026-12-10T04:25:21+00:00",
+    "geocode_source": "nominatim",
+    "geocode_status": "success",
+    "geocoded_address": "24, Durham Road, San Anselmo, Marin County, California, 94960, United States",
+    "last_changed_at": "2026-12-10T04:25:21+00:00",
+    "last_seen_at": "2026-12-10T04:25:21+00:00",
+    "latitude": "37.9871255",
+    "longitude": "-122.5664379"
+  },
   "0403953d41101abe": {
     "address": "600 Red Hill Ave",
     "address_id": "0403953d41101abe",
@@ -823,7 +841,7 @@
     "geocode_status": "success",
     "geocoded_address": "27, San Rafael Avenue, San Anselmo, Marin County, California, 94960, United States",
     "last_changed_at": "2026-07-18T14:34:52+00:00",
-    "last_seen_at": "2026-10-13T19:54:31+00:00",
+    "last_seen_at": "2026-12-10T04:24:23+00:00",
     "latitude": "37.9764267",
     "longitude": "-122.5650604"
   },
@@ -3721,7 +3739,7 @@
     "geocode_status": "success",
     "geocoded_address": "60, Sequoia Drive, San Anselmo, Marin County, California, 94960, United States",
     "last_changed_at": "2026-04-12T20:03:39+00:00",
-    "last_seen_at": "2026-11-24T01:06:00+00:00",
+    "last_seen_at": "2026-12-10T04:20:43+00:00",
     "latitude": "37.9831796",
     "longitude": "-122.5574959"
   },
@@ -4999,7 +5017,7 @@
     "geocode_status": "success",
     "geocoded_address": "30, Sais Avenue, San Anselmo, Marin County, California, 94960, United States",
     "last_changed_at": "2026-04-12T20:17:44+00:00",
-    "last_seen_at": "2026-09-23T17:55:37+00:00",
+    "last_seen_at": "2026-12-10T04:25:09+00:00",
     "latitude": "37.9800353",
     "longitude": "-122.5674913"
   },
@@ -5719,7 +5737,7 @@
     "geocode_status": "success",
     "geocoded_address": "70, Tamalpais Avenue, San Anselmo, Marin County, California, 94960, United States",
     "last_changed_at": "2026-04-12T18:13:24+00:00",
-    "last_seen_at": "2026-04-12T18:13:24+00:00",
+    "last_seen_at": "2026-12-10T04:23:39+00:00",
     "latitude": "37.9752010",
     "longitude": "-122.5662780"
   },
@@ -5917,7 +5935,7 @@
     "geocode_status": "success",
     "geocoded_address": "77, Mountain View Avenue, San Anselmo, Marin County, California, 94960, United States",
     "last_changed_at": "2026-04-12T20:07:01+00:00",
-    "last_seen_at": "2026-11-24T23:08:07+00:00",
+    "last_seen_at": "2026-12-10T04:24:32+00:00",
     "latitude": "37.9865175",
     "longitude": "-122.5714790"
   },
@@ -10399,7 +10417,7 @@
     "geocode_status": "success",
     "geocoded_address": "90, Butterfield Road, San Anselmo, Marin County, California, 94960, United States",
     "last_changed_at": "2026-09-23T17:56:01+00:00",
-    "last_seen_at": "2026-09-23T17:56:01+00:00",
+    "last_seen_at": "2026-12-10T04:20:17+00:00",
     "latitude": "37.9897642",
     "longitude": "-122.5773110"
   },
@@ -10474,6 +10492,24 @@
     "last_seen_at": "2026-06-25T15:59:35+00:00",
     "latitude": "37.9726712",
     "longitude": "-122.5704070"
+  },
+  "5eefa33dbfb2f22e": {
+    "address": "5 Carlson Ave",
+    "address_id": "5eefa33dbfb2f22e",
+    "city_state_zip": "San Anselmo, CA, 94960",
+    "data_hash": "109c09fc2b3d51816b48723b95101f83890316197e6e945dbe6e6396244d58b1",
+    "extra": {},
+    "first_seen_at": "2026-12-10T04:20:23+00:00",
+    "geocode_attempts": 1,
+    "geocode_error": "",
+    "geocode_last_attempt_at": "2026-12-10T04:25:25+00:00",
+    "geocode_source": "nominatim",
+    "geocode_status": "success",
+    "geocoded_address": "5, Carlson Avenue, San Anselmo, Marin County, California, 94960, United States",
+    "last_changed_at": "2026-12-10T04:25:25+00:00",
+    "last_seen_at": "2026-12-10T04:25:25+00:00",
+    "latitude": "37.9933221",
+    "longitude": "-122.5771490"
   },
   "5f210e1944f4828d": {
     "address": "20 Hillcrest Ct",
@@ -11245,7 +11281,7 @@
     "geocode_status": "success",
     "geocoded_address": "Swirl, 916, Sir Francis Drake Boulevard, San Anselmo, Marin County, California, 94960, United States",
     "last_changed_at": "2026-10-09T18:55:20+00:00",
-    "last_seen_at": "2026-10-09T18:55:20+00:00",
+    "last_seen_at": "2026-12-10T04:24:41+00:00",
     "latitude": "37.9817519",
     "longitude": "-122.5662110"
   },
@@ -12919,7 +12955,7 @@
     "geocode_status": "success",
     "geocoded_address": "5, Ross Avenue, San Anselmo, Marin County, California, 94960, United States",
     "last_changed_at": "2026-04-12T20:03:39+00:00",
-    "last_seen_at": "2026-04-12T20:03:39+00:00",
+    "last_seen_at": "2026-12-10T04:23:39+00:00",
     "latitude": "37.9723349",
     "longitude": "-122.5621598"
   },
@@ -13624,6 +13660,24 @@
     "last_seen_at": "2026-04-12T20:04:41+00:00",
     "latitude": "37.9887765",
     "longitude": "-122.5728250"
+  },
+  "78c13188166f9a6a": {
+    "address": "37 Ross Ave Unit 4",
+    "address_id": "78c13188166f9a6a",
+    "city_state_zip": "San Anselmo, CA, 94960",
+    "data_hash": "0be51e3d6b46e0f0258068349343c0433cac3487d5486cdb39cb652e30feefef",
+    "extra": {},
+    "first_seen_at": "2026-12-10T04:20:33+00:00",
+    "geocode_attempts": 0,
+    "geocode_error": "",
+    "geocode_last_attempt_at": "",
+    "geocode_source": "nominatim",
+    "geocode_status": "success",
+    "geocoded_address": "37, Ross Avenue, San Anselmo, Marin County, California, 94960, United States",
+    "last_changed_at": "2026-12-10T04:20:33+00:00",
+    "last_seen_at": "2026-12-10T04:20:33+00:00",
+    "latitude": "37.9719423",
+    "longitude": "-122.5634065"
   },
   "78d157028f8827d1": {
     "address": "54 Vineyard Ave",
@@ -14557,7 +14611,7 @@
     "geocode_status": "success",
     "geocoded_address": "75, Ross Avenue, San Anselmo, Marin County, California, 94960, United States",
     "last_changed_at": "2026-09-22T17:40:49+00:00",
-    "last_seen_at": "2026-09-22T17:40:49+00:00",
+    "last_seen_at": "2026-12-10T04:24:35+00:00",
     "latitude": "37.9715225",
     "longitude": "-122.5647484"
   },
@@ -14773,7 +14827,7 @@
     "geocode_status": "success",
     "geocoded_address": "196, Oak Springs Drive, San Anselmo, Marin County, California, 94960, United States",
     "last_changed_at": "2026-04-12T20:11:43+00:00",
-    "last_seen_at": "2026-09-16T17:39:30+00:00",
+    "last_seen_at": "2026-12-10T04:25:00+00:00",
     "latitude": "37.9970868",
     "longitude": "-122.5858976"
   },
@@ -15493,7 +15547,7 @@
     "geocode_status": "success",
     "geocoded_address": "162, The Alameda, San Anselmo, Marin County, California, 94960, United States",
     "last_changed_at": "2026-11-09T23:05:38+00:00",
-    "last_seen_at": "2026-11-09T23:05:38+00:00",
+    "last_seen_at": "2026-12-10T04:25:18+00:00",
     "latitude": "37.9927099",
     "longitude": "-122.5753670"
   },
@@ -16609,7 +16663,7 @@
     "geocode_status": "success",
     "geocoded_address": "1208, Sir Francis Drake Boulevard, San Anselmo, Marin County, California, 94960, United States",
     "last_changed_at": "2026-04-12T20:13:13+00:00",
-    "last_seen_at": "2026-07-21T15:20:36+00:00",
+    "last_seen_at": "2026-12-10T04:24:13+00:00",
     "latitude": "37.9833976",
     "longitude": "-122.5705109"
   },
@@ -18391,7 +18445,7 @@
     "geocode_status": "success",
     "geocoded_address": "71, Oak Springs Drive, San Anselmo, Marin County, California, 94960, United States",
     "last_changed_at": "2026-08-14T14:31:03+00:00",
-    "last_seen_at": "2026-12-02T11:56:49+00:00",
+    "last_seen_at": "2026-12-10T04:24:57+00:00",
     "latitude": "37.9989073",
     "longitude": "-122.5840493"
   },
@@ -18502,6 +18556,24 @@
     "last_seen_at": "2026-04-14T01:28:40+00:00",
     "latitude": "37.9919476",
     "longitude": "-122.5716898"
+  },
+  "a2db9e9d6b0e5d45": {
+    "address": "4 Hillcrest Ave",
+    "address_id": "a2db9e9d6b0e5d45",
+    "city_state_zip": "San Anselmo, CA, 94960",
+    "data_hash": "17fd5efeb2802743340069552887edc1e90da8b1fcebf8dcfea4b1cd0abc6296",
+    "extra": {},
+    "first_seen_at": "2026-12-10T04:25:14+00:00",
+    "geocode_attempts": 1,
+    "geocode_error": "",
+    "geocode_last_attempt_at": "2026-12-10T04:25:21+00:00",
+    "geocode_source": "nominatim",
+    "geocode_status": "success",
+    "geocoded_address": "4, Hillcrest Avenue, San Anselmo, Marin County, California, 94960, United States",
+    "last_changed_at": "2026-12-10T04:25:21+00:00",
+    "last_seen_at": "2026-12-10T04:25:21+00:00",
+    "latitude": "37.9779703",
+    "longitude": "-122.5718766"
   },
   "a2ed345104fd8ecd": {
     "address": "16 Santa Barbara Ave",
@@ -19096,6 +19168,24 @@
     "last_seen_at": "2026-04-14T17:56:49+00:00",
     "latitude": "37.9793407",
     "longitude": "-122.5738831"
+  },
+  "a71d23a753db5a34": {
+    "address": "21 Santa Barbara Ave",
+    "address_id": "a71d23a753db5a34",
+    "city_state_zip": "San Anselmo, CA, 94960",
+    "data_hash": "0e69b927ae1c7fad78c0d884086175511880bd2b940db690e43f64bc7f9aaf6e",
+    "extra": {},
+    "first_seen_at": "2026-12-10T04:24:06+00:00",
+    "geocode_attempts": 1,
+    "geocode_error": "",
+    "geocode_last_attempt_at": "2026-12-10T04:25:23+00:00",
+    "geocode_source": "nominatim",
+    "geocode_status": "success",
+    "geocoded_address": "21, Santa Barbara Avenue, San Anselmo, Marin County, California, 94960, United States",
+    "last_changed_at": "2026-12-10T04:25:23+00:00",
+    "last_seen_at": "2026-12-10T04:25:23+00:00",
+    "latitude": "37.9870097",
+    "longitude": "-122.5659399"
   },
   "a7616369a8834f6c": {
     "address": "35 Sunny Hills Dr",
@@ -24943,7 +25033,7 @@
     "geocode_status": "success",
     "geocoded_address": "168, Meadowcroft Drive, San Anselmo, Marin County, California, 94960, United States",
     "last_changed_at": "2026-04-12T20:21:46+00:00",
-    "last_seen_at": "2026-04-14T17:55:55+00:00",
+    "last_seen_at": "2026-12-10T04:24:16+00:00",
     "latitude": "37.9885090",
     "longitude": "-122.5768840"
   },
@@ -25141,7 +25231,7 @@
     "geocode_status": "success",
     "geocoded_address": "220, Crescent Road, San Anselmo, Marin County, California, 94960, United States",
     "last_changed_at": "2026-04-12T20:07:05+00:00",
-    "last_seen_at": "2026-11-09T23:05:28+00:00",
+    "last_seen_at": "2026-12-10T04:24:38+00:00",
     "latitude": "37.9736620",
     "longitude": "-122.5680160"
   },
@@ -25360,6 +25450,24 @@
     "last_seen_at": "2026-04-18T14:26:54+00:00",
     "latitude": "37.9781803",
     "longitude": "-122.5525102"
+  },
+  "d8866f4f8fea68e1": {
+    "address": "435 Laurel Ave",
+    "address_id": "d8866f4f8fea68e1",
+    "city_state_zip": "San Anselmo, CA, 94960",
+    "data_hash": "59e83c25855aaa4d6eb5ee0ef895eff6d926a8e87ec814b16901ae35c7ac7be6",
+    "extra": {},
+    "first_seen_at": "2026-12-10T04:23:40+00:00",
+    "geocode_attempts": 1,
+    "geocode_error": "",
+    "geocode_last_attempt_at": "2026-12-10T04:25:23+00:00",
+    "geocode_source": "nominatim",
+    "geocode_status": "success",
+    "geocoded_address": "435, Laurel Avenue, San Anselmo, Marin County, California, 94960, United States",
+    "last_changed_at": "2026-12-10T04:25:23+00:00",
+    "last_seen_at": "2026-12-10T04:25:23+00:00",
+    "latitude": "37.9745693",
+    "longitude": "-122.5689319"
   },
   "d89099f5a36d906b": {
     "address": "94 Spring Grove Ave",
