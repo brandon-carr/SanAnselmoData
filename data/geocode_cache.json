@@ -3927,6 +3927,14 @@
     "queried_at": "2026-04-12T20:52:27+00:00",
     "query": "1633 San Anselmo Ave, San Anselmo, CA, 94960"
   },
+  "1635 san anselmo ave, san anselmo, ca, 94960": {
+    "geocode_source": "nominatim",
+    "geocoded_address": "1635, San Anselmo Avenue, San Anselmo, Marin County, California, 94960, United States",
+    "latitude": "37.9853980",
+    "longitude": "-122.5766180",
+    "queried_at": "2026-12-11T06:45:17+00:00",
+    "query": "1635 San Anselmo Ave, San Anselmo, CA, 94960"
+  },
   "164 camino de herrera, san anselmo, ca, 94960": {
     "geocode_source": "nominatim",
     "geocoded_address": "164, Camino de Herrera, San Anselmo, Marin County, California, 94960, United States",
@@ -4198,6 +4206,14 @@
     "longitude": "-122.5578405",
     "queried_at": "2026-04-12T20:39:27+00:00",
     "query": "171 Prospect Ave, San Anselmo, CA, 94960"
+  },
+  "172 butterfield rd, san anselmo, ca, 94960": {
+    "geocode_source": "nominatim",
+    "geocoded_address": "172, Butterfield Road, San Anselmo, Marin County, California, 94960, United States",
+    "latitude": "37.9927358",
+    "longitude": "-122.5766452",
+    "queried_at": "2026-12-11T06:45:18+00:00",
+    "query": "172 Butterfield Rd, San Anselmo, CA, 94960"
   },
   "172 morningside dr, san anselmo, ca, 94960": {
     "geocode_source": "nominatim",
@@ -9519,6 +9535,14 @@
     "queried_at": "2026-04-12T20:25:50+00:00",
     "query": "48 Butterfield Rd, San Anselmo, CA, 94960"
   },
+  "48 calumet ave, san anselmo, ca, 94960": {
+    "geocode_source": "nominatim",
+    "geocoded_address": "48, Calumet Avenue, San Anselmo, Marin County, California, 94960, United States",
+    "latitude": "37.9805674",
+    "longitude": "-122.5687713",
+    "queried_at": "2026-12-11T06:45:16+00:00",
+    "query": "48 Calumet Ave, San Anselmo, CA, 94960"
+  },
   "48 camino de herrera, san anselmo, ca, 94960": {
     "geocode_source": "nominatim",
     "geocoded_address": "48, Camino de Herrera, San Anselmo, Marin County, California, 94960, United States",
@@ -12334,6 +12358,14 @@
     "longitude": "-122.5716787",
     "queried_at": "2026-04-12T20:54:30+00:00",
     "query": "8 Laurel Ave, San Anselmo, CA, 94960"
+  },
+  "8 medway rd, san anselmo, ca, 94960": {
+    "geocode_source": "nominatim",
+    "geocoded_address": "8, Medway Road, San Anselmo, Marin County, California, 94960, United States",
+    "latitude": "37.9843575",
+    "longitude": "-122.5766043",
+    "queried_at": "2026-12-11T06:45:19+00:00",
+    "query": "8 Medway Rd, San Anselmo, CA, 94960"
   },
   "8 monterey ave, san anselmo, ca, 94960": {
     "geocode_source": "nominatim",
