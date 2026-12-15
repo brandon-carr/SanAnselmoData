@@ -319,7 +319,7 @@
     "geocode_status": "success",
     "geocoded_address": "185, Morningside Drive, San Anselmo, Marin County, California, 94960, United States",
     "last_changed_at": "2026-10-29T19:07:07+00:00",
-    "last_seen_at": "2026-12-11T06:44:21+00:00",
+    "last_seen_at": "2026-12-15T10:56:35+00:00",
     "latitude": "37.9879821",
     "longitude": "-122.5773193"
   },
@@ -3599,6 +3599,24 @@
     "latitude": "37.9979404",
     "longitude": "-122.5861857"
   },
+  "1dcc06b57fb4e634": {
+    "address": "139 Humboldt Ave",
+    "address_id": "1dcc06b57fb4e634",
+    "city_state_zip": "San Anselmo, CA, 94960",
+    "data_hash": "2f6733ffcdff2ae03199ba2b04a5e6853d62425213facb2ba2c7cacec1ddef48",
+    "extra": {},
+    "first_seen_at": "2026-12-15T10:56:21+00:00",
+    "geocode_attempts": 1,
+    "geocode_error": "",
+    "geocode_last_attempt_at": "2026-12-15T10:57:08+00:00",
+    "geocode_source": "nominatim",
+    "geocode_status": "success",
+    "geocoded_address": "139, Humboldt Avenue, San Anselmo, Marin County, California, 94960, United States",
+    "last_changed_at": "2026-12-15T10:57:08+00:00",
+    "last_seen_at": "2026-12-15T10:57:08+00:00",
+    "latitude": "37.9806273",
+    "longitude": "-122.5782486"
+  },
   "1decfa571cdcc08d": {
     "address": "146 Calumet Ave",
     "address_id": "1decfa571cdcc08d",
@@ -4135,7 +4153,7 @@
     "geocode_status": "success",
     "geocoded_address": "106, Spring Grove Avenue, San Anselmo, Marin County, California, 94960, United States",
     "last_changed_at": "2026-04-12T18:37:13+00:00",
-    "last_seen_at": "2026-07-02T15:37:08+00:00",
+    "last_seen_at": "2026-12-15T10:54:22+00:00",
     "latitude": "37.9748915",
     "longitude": "-122.5550651"
   },
@@ -7195,7 +7213,7 @@
     "geocode_status": "success",
     "geocoded_address": "1037, San Anselmo Avenue, San Anselmo, Marin County, California, 94960, United States",
     "last_changed_at": "2026-12-02T11:57:20+00:00",
-    "last_seen_at": "2026-12-02T11:57:20+00:00",
+    "last_seen_at": "2026-12-15T10:56:59+00:00",
     "latitude": "37.9782992",
     "longitude": "-122.5703072"
   },
@@ -8635,7 +8653,7 @@
     "geocode_status": "success",
     "geocoded_address": "25, Valley Road, San Anselmo, Marin County, California, 94960, United States",
     "last_changed_at": "2026-05-24T14:47:37+00:00",
-    "last_seen_at": "2026-09-02T17:13:03+00:00",
+    "last_seen_at": "2026-12-15T10:56:48+00:00",
     "latitude": "37.9890288",
     "longitude": "-122.5824578"
   },
@@ -8887,7 +8905,7 @@
     "geocode_status": "success",
     "geocoded_address": "405, Scenic Avenue, San Anselmo, Marin County, California, 94960, United States",
     "last_changed_at": "2026-04-12T20:21:31+00:00",
-    "last_seen_at": "2026-11-17T21:50:29+00:00",
+    "last_seen_at": "2026-12-15T10:56:38+00:00",
     "latitude": "37.9806793",
     "longitude": "-122.5795125"
   },
@@ -13729,7 +13747,7 @@
     "geocode_status": "success",
     "geocoded_address": "22, Bennit Avenue, San Anselmo, Marin County, California, 94960, United States",
     "last_changed_at": "2026-04-12T18:32:21+00:00",
-    "last_seen_at": "2026-04-14T17:56:11+00:00",
+    "last_seen_at": "2026-12-15T10:56:41+00:00",
     "latitude": "37.9881240",
     "longitude": "-122.5795890"
   },
@@ -14539,7 +14557,7 @@
     "geocode_status": "success",
     "geocoded_address": "1635, San Anselmo Avenue, San Anselmo, Marin County, California, 94960, United States",
     "last_changed_at": "2026-12-11T06:45:16+00:00",
-    "last_seen_at": "2026-12-11T06:45:16+00:00",
+    "last_seen_at": "2026-12-15T10:56:57+00:00",
     "latitude": "37.9853980",
     "longitude": "-122.5766180"
   },
@@ -15313,7 +15331,7 @@
     "geocode_status": "success",
     "geocoded_address": "11, Monterey Avenue, San Anselmo, Marin County, California, 94960, United States",
     "last_changed_at": "2026-05-20T16:35:52+00:00",
-    "last_seen_at": "2026-05-20T16:35:52+00:00",
+    "last_seen_at": "2026-12-15T10:56:40+00:00",
     "latitude": "37.9845387",
     "longitude": "-122.5645204"
   },
@@ -15583,7 +15601,7 @@
     "geocode_status": "success",
     "geocoded_address": "162, The Alameda, San Anselmo, Marin County, California, 94960, United States",
     "last_changed_at": "2026-11-09T23:05:38+00:00",
-    "last_seen_at": "2026-12-11T06:44:51+00:00",
+    "last_seen_at": "2026-12-15T10:57:01+00:00",
     "latitude": "37.9927099",
     "longitude": "-122.5753670"
   },
@@ -18503,6 +18521,24 @@
     "latitude": "37.9989073",
     "longitude": "-122.5840493"
   },
+  "a14536af054e099c": {
+    "address": "3 Brookside Dr",
+    "address_id": "a14536af054e099c",
+    "city_state_zip": "San Anselmo, CA, 94960",
+    "data_hash": "10e85e20739b172cb5442a6cfdb2097f0e51c5ca499c6fb11b59a739a94847e1",
+    "extra": {},
+    "first_seen_at": "2026-12-15T10:56:01+00:00",
+    "geocode_attempts": 1,
+    "geocode_error": "",
+    "geocode_last_attempt_at": "2026-12-15T10:57:09+00:00",
+    "geocode_source": "nominatim",
+    "geocode_status": "success",
+    "geocoded_address": "3, Brookside Drive, San Anselmo, Marin County, California, 94960, United States",
+    "last_changed_at": "2026-12-15T10:57:09+00:00",
+    "last_seen_at": "2026-12-15T10:57:09+00:00",
+    "latitude": "37.9857946",
+    "longitude": "-122.5709693"
+  },
   "a1885ce8d9350063": {
     "address": "55 Crooked Ave",
     "address_id": "a1885ce8d9350063",
@@ -18625,7 +18661,7 @@
     "geocode_status": "success",
     "geocoded_address": "4, Hillcrest Avenue, San Anselmo, Marin County, California, 94960, United States",
     "last_changed_at": "2026-12-10T04:25:21+00:00",
-    "last_seen_at": "2026-12-10T04:25:21+00:00",
+    "last_seen_at": "2026-12-15T10:56:32+00:00",
     "latitude": "37.9779703",
     "longitude": "-122.5718766"
   },
@@ -22873,7 +22909,7 @@
     "geocode_status": "success",
     "geocoded_address": "128, Calumet Avenue, San Anselmo, Marin County, California, 94960, United States",
     "last_changed_at": "2026-04-12T20:02:39+00:00",
-    "last_seen_at": "2026-11-10T20:30:38+00:00",
+    "last_seen_at": "2026-12-15T10:56:46+00:00",
     "latitude": "37.9791853",
     "longitude": "-122.5685471"
   },
@@ -27107,6 +27143,24 @@
     "latitude": "",
     "longitude": ""
   },
+  "e64e2e6b001eb3eb": {
+    "address": "101 Woodside Dr",
+    "address_id": "e64e2e6b001eb3eb",
+    "city_state_zip": "San Anselmo, CA, 94960",
+    "data_hash": "977a0dcb5a12b540bc4d20e20f3e278999b3d12a73510e0f3da4e396af062ee3",
+    "extra": {},
+    "first_seen_at": "2026-12-15T10:57:02+00:00",
+    "geocode_attempts": 1,
+    "geocode_error": "",
+    "geocode_last_attempt_at": "2026-12-15T10:57:07+00:00",
+    "geocode_source": "nominatim",
+    "geocode_status": "success",
+    "geocoded_address": "101, Woodside Drive, San Anselmo, Marin County, California, 94960, United States",
+    "last_changed_at": "2026-12-15T10:57:07+00:00",
+    "last_seen_at": "2026-12-15T10:57:07+00:00",
+    "latitude": "37.9969850",
+    "longitude": "-122.5817450"
+  },
   "e6662b63d8009252": {
     "address": "",
     "address_id": "e6662b63d8009252",
@@ -27643,7 +27697,7 @@
     "geocode_status": "success",
     "geocoded_address": "128, The Alameda, San Anselmo, Marin County, California, 94960, United States",
     "last_changed_at": "2026-08-19T14:04:18+00:00",
-    "last_seen_at": "2026-11-02T22:26:08+00:00",
+    "last_seen_at": "2026-12-15T10:57:03+00:00",
     "latitude": "37.9918049",
     "longitude": "-122.5745473"
   },
