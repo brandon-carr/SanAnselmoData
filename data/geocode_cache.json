@@ -11839,6 +11839,14 @@
     "queried_at": "2026-04-12T20:52:23+00:00",
     "query": "72 Alder Ave, San Anselmo, CA, 94960"
   },
+  "72 broadmoor ave, san anselmo, ca, 94960": {
+    "geocode_source": "nominatim",
+    "geocoded_address": "72, Broadmoor Avenue, San Anselmo, Marin County, California, 94960, United States",
+    "latitude": "37.9888191",
+    "longitude": "-122.5738883",
+    "queried_at": "2026-12-18T18:16:17+00:00",
+    "query": "72 Broadmoor Ave, San Anselmo, CA, 94960"
+  },
   "72 elm ave, san anselmo, ca, 94960": {
     "geocode_source": "nominatim",
     "geocoded_address": "72, Elm Avenue, San Anselmo, Marin County, California, 94960, United States",
