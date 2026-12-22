@@ -1489,7 +1489,7 @@
     "geocode_status": "success",
     "geocoded_address": "172, Butterfield Road, San Anselmo, Marin County, California, 94960, United States",
     "last_changed_at": "2026-12-11T06:45:17+00:00",
-    "last_seen_at": "2026-12-11T06:45:17+00:00",
+    "last_seen_at": "2026-12-22T20:00:44+00:00",
     "latitude": "37.9927358",
     "longitude": "-122.5766452"
   },
@@ -4405,7 +4405,7 @@
     "geocode_status": "success",
     "geocoded_address": "49, South Oak Avenue, San Anselmo, Marin County, California, 94960, United States",
     "last_changed_at": "2026-04-20T15:07:00+00:00",
-    "last_seen_at": "2026-04-20T15:07:00+00:00",
+    "last_seen_at": "2026-12-22T20:00:28+00:00",
     "latitude": "37.9719958",
     "longitude": "-122.5755613"
   },
@@ -14377,7 +14377,7 @@
     "geocode_status": "success",
     "geocoded_address": "109, Floribel Avenue, San Anselmo, Marin County, California, 94960, United States",
     "last_changed_at": "2026-04-14T18:24:26+00:00",
-    "last_seen_at": "2026-04-14T18:24:26+00:00",
+    "last_seen_at": "2026-12-22T20:00:41+00:00",
     "latitude": "37.9769733",
     "longitude": "-122.5769192"
   },
@@ -19057,7 +19057,7 @@
     "geocode_status": "success",
     "geocoded_address": "24, Elm Avenue, San Anselmo, Marin County, California, 94960, United States",
     "last_changed_at": "2026-09-18T17:08:24+00:00",
-    "last_seen_at": "2026-09-22T17:40:41+00:00",
+    "last_seen_at": "2026-12-22T20:00:39+00:00",
     "latitude": "37.9805835",
     "longitude": "-122.5767966"
   },
@@ -24097,7 +24097,7 @@
     "geocode_status": "success",
     "geocoded_address": "1324, San Anselmo Avenue, San Anselmo, Marin County, California, 94960, United States",
     "last_changed_at": "2026-04-12T20:17:50+00:00",
-    "last_seen_at": "2026-04-12T20:17:50+00:00",
+    "last_seen_at": "2026-12-22T20:00:36+00:00",
     "latitude": "37.9799385",
     "longitude": "-122.5743600"
   },
@@ -27211,7 +27211,7 @@
     "geocode_status": "error",
     "geocoded_address": "",
     "last_changed_at": "2026-04-12T20:20:46+00:00",
-    "last_seen_at": "2026-10-12T21:47:30+00:00",
+    "last_seen_at": "2026-12-22T20:00:08+00:00",
     "latitude": "",
     "longitude": ""
   },
