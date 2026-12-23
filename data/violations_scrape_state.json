@@ -1,19 +1,20 @@
 {
   "batch_size": 50,
   "errors": [],
-  "last_run_finished_at": "2026-12-22T20:00:16+00:00",
-  "last_run_started_at": "2026-12-22T19:59:58+00:00",
+  "last_run_finished_at": "2026-12-23T19:39:00+00:00",
+  "last_run_started_at": "2026-12-23T19:38:55+00:00",
   "last_run_status": "success",
   "last_summary": {
     "prefix_summaries": {
       "AB": {
         "changed": 0,
-        "found": 1,
-        "new": 1,
+        "found": 0,
+        "new": 0,
         "next_sequence": 135,
         "prefix": "AB",
         "requested_batch_size": 50,
-        "start_sequence": 134,
+        "skipped_recently_exhausted": true,
+        "start_sequence": 135,
         "stopped_at_missing": "AB2026-0135",
         "unchanged": 0,
         "year": 2026
@@ -25,6 +26,7 @@
         "next_sequence": 1,
         "prefix": "CV",
         "requested_batch_size": 50,
+        "skipped_recently_exhausted": true,
         "start_sequence": 1,
         "stopped_at_missing": "CV2026-0001",
         "unchanged": 0,
