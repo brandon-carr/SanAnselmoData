@@ -2927,6 +2927,14 @@
     "queried_at": "2026-04-12T20:51:25+00:00",
     "query": "1415 Sir Francis Drake Blvd, San Anselmo, CA, 94960"
   },
+  "1416 sir francis drake blvd, san anselmo, ca, 94960": {
+    "geocode_source": "nominatim",
+    "geocoded_address": "1416, Sir Francis Drake Boulevard, San Anselmo, Marin County, California, 94960, United States",
+    "latitude": "37.9860925",
+    "longitude": "-122.5753579",
+    "queried_at": "2026-12-24T19:38:43+00:00",
+    "query": "1416 Sir Francis Drake Blvd, San Anselmo, CA, 94960"
+  },
   "142 calumet ave, san anselmo, ca, 94960": {
     "geocode_source": "nominatim",
     "geocoded_address": "142, Calumet Avenue, San Anselmo, Marin County, California, 94960, United States",
@@ -6702,6 +6710,14 @@
     "longitude": "-122.5727818",
     "queried_at": "2026-04-12T19:02:25+00:00",
     "query": "27 Brookside Dr, San Anselmo, CA, 94960"
+  },
+  "27 carolina ave, san anselmo, ca, 94960": {
+    "geocode_source": "nominatim",
+    "geocoded_address": "27, Carolina Avenue, San Anselmo, Marin County, California, 94960, United States",
+    "latitude": "37.9784305",
+    "longitude": "-122.5538401",
+    "queried_at": "2026-12-24T19:38:44+00:00",
+    "query": "27 Carolina Ave, San Anselmo, CA, 94960"
   },
   "27 florence ave, san anselmo, ca, 94960": {
     "geocode_source": "nominatim",
