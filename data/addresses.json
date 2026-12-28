@@ -9265,7 +9265,7 @@
     "geocode_status": "success",
     "geocoded_address": "39, Bennit Avenue, San Anselmo, Marin County, California, 94960, United States",
     "last_changed_at": "2026-04-12T20:11:10+00:00",
-    "last_seen_at": "2026-12-17T18:31:36+00:00",
+    "last_seen_at": "2026-12-28T23:29:09+00:00",
     "latitude": "37.9893078",
     "longitude": "-122.5797442"
   },
@@ -10111,7 +10111,7 @@
     "geocode_status": "success",
     "geocoded_address": "189, Oak Springs Drive, San Anselmo, Marin County, California, 94960, United States",
     "last_changed_at": "2026-04-12T18:32:19+00:00",
-    "last_seen_at": "2026-08-12T14:33:50+00:00",
+    "last_seen_at": "2026-12-28T23:29:22+00:00",
     "latitude": "37.9975205",
     "longitude": "-122.5858287"
   },
@@ -13243,7 +13243,7 @@
     "geocode_status": "success",
     "geocoded_address": "28, Laurel Avenue, San Anselmo, Marin County, California, 94960, United States",
     "last_changed_at": "2026-04-12T18:36:05+00:00",
-    "last_seen_at": "2026-08-19T14:02:54+00:00",
+    "last_seen_at": "2026-12-28T23:29:23+00:00",
     "latitude": "37.9784052",
     "longitude": "-122.5718674"
   },
@@ -14434,6 +14434,24 @@
     "last_seen_at": "2026-12-17T18:32:11+00:00",
     "latitude": "37.9722841",
     "longitude": "-122.5649918"
+  },
+  "7dcb1e8e3d8b35f4": {
+    "address": "40 Elm Ave",
+    "address_id": "7dcb1e8e3d8b35f4",
+    "city_state_zip": "San Anselmo, CA, 94960",
+    "data_hash": "c528a7de43f723c423eeb41a0c9d337ca2a15a924bec4a0c4aa42a8c443549d5",
+    "extra": {},
+    "first_seen_at": "2026-12-28T23:29:27+00:00",
+    "geocode_attempts": 1,
+    "geocode_error": "",
+    "geocode_last_attempt_at": "2026-12-28T23:29:34+00:00",
+    "geocode_source": "nominatim",
+    "geocode_status": "success",
+    "geocoded_address": "40, Elm Avenue, San Anselmo, Marin County, California, 94960, United States",
+    "last_changed_at": "2026-12-28T23:29:34+00:00",
+    "last_seen_at": "2026-12-28T23:29:34+00:00",
+    "latitude": "37.9801133",
+    "longitude": "-122.5765863"
   },
   "7ddfe2d88a9a91ec": {
     "address": "96 Broadmoor Ave",
@@ -15871,7 +15889,7 @@
     "geocode_status": "success",
     "geocoded_address": "102, Woodland Avenue, San Anselmo, Marin County, California, 94960, United States",
     "last_changed_at": "2026-04-12T18:35:34+00:00",
-    "last_seen_at": "2026-05-01T14:39:55+00:00",
+    "last_seen_at": "2026-12-28T23:29:31+00:00",
     "latitude": "37.9720840",
     "longitude": "-122.5660620"
   },
@@ -17401,7 +17419,7 @@
     "geocode_status": "success",
     "geocoded_address": "106, Hawthorne Avenue, San Anselmo, Marin County, California, 94960, United States",
     "last_changed_at": "2026-12-03T16:00:53+00:00",
-    "last_seen_at": "2026-12-17T18:32:14+00:00",
+    "last_seen_at": "2026-12-28T23:29:11+00:00",
     "latitude": "37.9871155",
     "longitude": "-122.5791173"
   },
@@ -17548,6 +17566,24 @@
     "last_seen_at": "2026-04-21T15:02:03+00:00",
     "latitude": "37.9908193",
     "longitude": "-122.5813582"
+  },
+  "995fb3e8d40f53cf": {
+    "address": "138 Woodland Ave",
+    "address_id": "995fb3e8d40f53cf",
+    "city_state_zip": "San Anselmo, CA, 94960",
+    "data_hash": "add764b49e51a1b48ce4f4c42eea3c46a8ccf8a41ca3caf0a964da436009ba8f",
+    "extra": {},
+    "first_seen_at": "2026-12-28T23:28:54+00:00",
+    "geocode_attempts": 1,
+    "geocode_error": "",
+    "geocode_last_attempt_at": "2026-12-28T23:29:35+00:00",
+    "geocode_source": "nominatim",
+    "geocode_status": "success",
+    "geocoded_address": "138, Woodland Avenue, San Anselmo, Marin County, California, 94960, United States",
+    "last_changed_at": "2026-12-28T23:29:35+00:00",
+    "last_seen_at": "2026-12-28T23:29:35+00:00",
+    "latitude": "37.9721591",
+    "longitude": "-122.5670064"
   },
   "99956fbcd2144944": {
     "address": "4 Hawthorne Ave",
@@ -26347,7 +26383,7 @@
     "geocode_status": "success",
     "geocoded_address": "77, Angela Avenue, San Anselmo, Marin County, California, 94960, United States",
     "last_changed_at": "2026-04-12T20:12:01+00:00",
-    "last_seen_at": "2026-04-12T20:12:01+00:00",
+    "last_seen_at": "2026-12-28T23:29:17+00:00",
     "latitude": "37.9987263",
     "longitude": "-122.5796927"
   },
@@ -27247,7 +27283,7 @@
     "geocode_status": "error",
     "geocoded_address": "",
     "last_changed_at": "2026-04-12T20:20:46+00:00",
-    "last_seen_at": "2026-12-24T19:38:10+00:00",
+    "last_seen_at": "2026-12-28T23:28:54+00:00",
     "latitude": "",
     "longitude": ""
   },
