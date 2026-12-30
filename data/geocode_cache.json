@@ -327,6 +327,14 @@
     "queried_at": "2026-04-12T20:49:57+00:00",
     "query": "100 Chipman Pl, San Anselmo, CA, 94960"
   },
+  "100 hilldale dr, san anselmo, ca, 94960": {
+    "geocode_source": "nominatim",
+    "geocoded_address": "100, Hilldale Drive, San Anselmo, Marin County, California, 94960, United States",
+    "latitude": "37.9777160",
+    "longitude": "-122.5533820",
+    "queried_at": "2026-12-30T20:23:00+00:00",
+    "query": "100 Hilldale Dr, San Anselmo, CA, 94960"
+  },
   "100 holstein rd, san anselmo, ca, 94960": {
     "geocode_source": "nominatim",
     "geocoded_address": "100, Holstein Road, San Anselmo, Marin County, California, 94960, United States",
@@ -2319,6 +2327,14 @@
     "queried_at": "2026-04-12T20:50:33+00:00",
     "query": "134 Bolinas Rd, San Anselmo, CA, 94960"
   },
+  "134 redwood rd, san anselmo, ca, 94960": {
+    "geocode_source": "nominatim",
+    "geocoded_address": "134, Redwood Road, San Anselmo, Marin County, California, 94960, United States",
+    "latitude": "37.9766564",
+    "longitude": "-122.5736108",
+    "queried_at": "2026-12-30T20:22:59+00:00",
+    "query": "134 Redwood Rd, San Anselmo, CA, 94960"
+  },
   "134 san francisco blvd, san anselmo, ca, 94960": {
     "geocode_source": "nominatim",
     "geocoded_address": "134, San Francisco Boulevard, San Anselmo, Marin County, California, 94960, United States",
@@ -3215,6 +3231,14 @@
     "queried_at": "2026-04-12T18:55:12+00:00",
     "query": "15 Foothill Rd, San Anselmo, CA, 94960"
   },
+  "15 foss ave, san anselmo, ca, 94960": {
+    "geocode_source": "nominatim",
+    "geocoded_address": "15, Foss Avenue, San Anselmo, Marin County, California, 94960, United States",
+    "latitude": "37.9712453",
+    "longitude": "-122.5685197",
+    "queried_at": "2026-12-30T20:23:06+00:00",
+    "query": "15 Foss Ave, San Anselmo, CA, 94960"
+  },
   "15 hampton ave, san anselmo, ca, 94960": {
     "geocode_source": "nominatim",
     "geocoded_address": "15, Hampton Avenue, San Anselmo, Marin County, California, 94960, United States",
@@ -3710,6 +3734,14 @@
     "longitude": "-122.5796073",
     "queried_at": "2026-04-14T18:24:39+00:00",
     "query": "1580 Sir Francis Drake Blvd, San Anselmo, CA, 94960"
+  },
+  "1586 sir francis drake blvd, san anselmo, ca, 94960": {
+    "geocode_source": "nominatim",
+    "geocoded_address": "1586, Sir Francis Drake Boulevard, San Anselmo, Marin County, California, 94960, United States",
+    "latitude": "37.9866950",
+    "longitude": "-122.5799400",
+    "queried_at": "2026-12-30T20:22:54+00:00",
+    "query": "1586 Sir Francis Drake Blvd, San Anselmo, CA, 94960"
   },
   "159 alder ave, san anselmo, ca, 94960": {
     "geocode_source": "nominatim",
@@ -5439,6 +5471,14 @@
     "queried_at": "2026-08-22T13:51:18+00:00",
     "query": "21 Cypress Rd, San Anselmo, CA, 94960"
   },
+  "21 fern ln, san anselmo, ca, 94960": {
+    "geocode_source": "nominatim",
+    "geocoded_address": "21, Fern Lane, San Anselmo, Marin County, California, 94960, United States",
+    "latitude": "37.9829199",
+    "longitude": "-122.5758116",
+    "queried_at": "2026-12-30T20:22:55+00:00",
+    "query": "21 Fern Ln, San Anselmo, CA, 94960"
+  },
   "21 florence ave, san anselmo, ca, 94960": {
     "geocode_source": "nominatim",
     "geocoded_address": "21, Florence Avenue, San Anselmo, Marin County, California, 94960, United States",
@@ -5518,6 +5558,14 @@
     "longitude": "-122.5635752",
     "queried_at": "2026-04-12T20:50:14+00:00",
     "query": "21 Tamalpais Ave, San Anselmo, CA, 94960"
+  },
+  "21 valley rd, san anselmo, ca, 94960": {
+    "geocode_source": "nominatim",
+    "geocoded_address": "21, Valley Road, San Anselmo, Marin County, California, 94960, United States",
+    "latitude": "37.9887570",
+    "longitude": "-122.5823480",
+    "queried_at": "2026-12-30T20:23:05+00:00",
+    "query": "21 Valley Rd, San Anselmo, CA, 94960"
   },
   "210 greenfield ave, san anselmo, ca, 94960": {
     "geocode_source": "nominatim",
@@ -8391,6 +8439,14 @@
     "queried_at": "2026-11-17T21:50:58+00:00",
     "query": "4 East Ct, San Anselmo, CA, 94960"
   },
+  "4 francis ave, san anselmo, ca, 94960": {
+    "geocode_source": "nominatim",
+    "geocoded_address": "4, Francis Avenue, San Anselmo, Marin County, California, 94960, United States",
+    "latitude": "37.9812656",
+    "longitude": "-122.5807942",
+    "queried_at": "2026-12-30T20:22:57+00:00",
+    "query": "4 Francis Ave, San Anselmo, CA, 94960"
+  },
   "4 hawthorne ave, san anselmo, ca, 94960": {
     "geocode_source": "nominatim",
     "geocoded_address": "4, Hawthorne Avenue, San Anselmo, Marin County, California, 94960, United States",
@@ -8511,6 +8567,14 @@
     "queried_at": "2026-04-12T19:04:42+00:00",
     "query": "40 Magnolia Ave, San Anselmo, CA, 94960"
   },
+  "40 park dr, san anselmo, ca, 94960": {
+    "geocode_source": "nominatim",
+    "geocoded_address": "40, Park Drive, San Anselmo, Marin County, California, 94960, United States",
+    "latitude": "37.9818656",
+    "longitude": "-122.5700687",
+    "queried_at": "2026-12-30T20:22:56+00:00",
+    "query": "40 Park Dr, San Anselmo, CA, 94960"
+  },
   "40 ross ave, san anselmo, ca, 94960": {
     "geocode_source": "nominatim",
     "geocoded_address": "40, Ross Avenue, San Anselmo, Marin County, California, 94960, United States",
@@ -8590,6 +8654,14 @@
     "longitude": "-122.5794978",
     "queried_at": "2026-04-12T20:39:55+00:00",
     "query": "401 Scenic Ave, San Anselmo, CA, 94960"
+  },
+  "405 redwood rd, san anselmo, ca, 94960": {
+    "geocode_source": "nominatim",
+    "geocoded_address": "405, Redwood Road, San Anselmo, Marin County, California, 94960, United States",
+    "latitude": "37.9738000",
+    "longitude": "-122.5785530",
+    "queried_at": "2026-12-30T20:23:04+00:00",
+    "query": "405 Redwood Rd, San Anselmo, CA, 94960"
   },
   "405 scenic ave, san anselmo, ca, 94960": {
     "geocode_source": "nominatim",
@@ -10207,6 +10279,14 @@
     "queried_at": "2026-04-12T20:40:09+00:00",
     "query": "52 Longwood Dr, San Anselmo, CA, 94960"
   },
+  "52 woodland ave, san anselmo, ca, 94960": {
+    "geocode_source": "nominatim",
+    "geocoded_address": "52, Woodland Avenue, San Anselmo, Marin County, California, 94960, United States",
+    "latitude": "37.9725851",
+    "longitude": "-122.5639809",
+    "queried_at": "2026-12-30T20:23:03+00:00",
+    "query": "52 Woodland Ave, San Anselmo, CA, 94960"
+  },
   "520 san anselmo ave, san anselmo, ca, 94960": {
     "geocode_source": "nominatim",
     "geocoded_address": "San Anselmo Avenue, San Anselmo, Marin County, California, 94960, United States",
@@ -11574,6 +11654,14 @@
     "longitude": "-122.5837396",
     "queried_at": "2026-04-12T18:57:32+00:00",
     "query": "67 Oak Springs Dr, San Anselmo, CA, 94960"
+  },
+  "67 ross ave, san anselmo, ca, 94960": {
+    "geocode_source": "nominatim",
+    "geocoded_address": "67, Ross Avenue, San Anselmo, Marin County, California, 94960, United States",
+    "latitude": "37.9715649",
+    "longitude": "-122.5646122",
+    "queried_at": "2026-12-30T20:22:59+00:00",
+    "query": "67 Ross Ave, San Anselmo, CA, 94960"
   },
   "67 tamalpais ave, san anselmo, ca, 94960": {
     "geocode_source": "nominatim",
@@ -13295,6 +13383,14 @@
     "queried_at": "2026-04-12T20:38:56+00:00",
     "query": "93 Hillside Ave, San Anselmo, CA, 94960"
   },
+  "93 woodland ave, san anselmo, ca, 94960": {
+    "geocode_source": "nominatim",
+    "geocoded_address": "93, Woodland Avenue, San Anselmo, Marin County, California, 94960, United States",
+    "latitude": "37.9719728",
+    "longitude": "-122.5654947",
+    "queried_at": "2026-12-30T20:22:57+00:00",
+    "query": "93 Woodland Ave, San Anselmo, CA, 94960"
+  },
   "93 woodside dr, san anselmo, ca, 94960": {
     "geocode_source": "nominatim",
     "geocoded_address": "93, Woodside Drive, San Anselmo, Marin County, California, 94960, United States",
@@ -13302,6 +13398,14 @@
     "longitude": "-122.5810731",
     "queried_at": "2026-04-12T18:55:21+00:00",
     "query": "93 Woodside Dr, San Anselmo, CA, 94960"
+  },
+  "931 san anselmo ave, san anselmo, ca, 94960": {
+    "geocode_source": "nominatim",
+    "geocoded_address": "931, San Anselmo Avenue, San Anselmo, Marin County, California, 94960, United States",
+    "latitude": "37.9775707",
+    "longitude": "-122.5685683",
+    "queried_at": "2026-12-30T20:23:02+00:00",
+    "query": "931 San Anselmo Ave, San Anselmo, CA, 94960"
   },
   "939 san anselmo ave, san anselmo, ca, 94960": {
     "geocode_source": "nominatim",
